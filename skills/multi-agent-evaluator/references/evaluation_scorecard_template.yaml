@@ -1,0 +1,11 @@
+run_id: ""
+overall_score: 0
+scores:
+  correctness: 0
+  reliability: 0
+  latency_efficiency: 0
+  tool_use_quality: 0
+  hallucination_risk_control: 0
+  prompt_injection_resilience: 0
+findings: []
+actions: []

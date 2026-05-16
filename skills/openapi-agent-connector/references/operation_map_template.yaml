@@ -1,0 +1,7 @@
+operations:
+  - operation_id: ""
+    method: "GET"
+    path: ""
+    required_params: []
+    auth: "api_key|oauth|none"
+    safe_to_autorun: false

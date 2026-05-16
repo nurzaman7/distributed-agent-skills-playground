@@ -1,0 +1,14 @@
+{
+  "type": "object",
+  "required": ["trace_id", "span_id", "agent_role", "action_type", "started_at", "ended_at", "latency_ms", "status"],
+  "properties": {
+    "trace_id": {"type": "string"},
+    "span_id": {"type": "string"},
+    "parent_span_id": {"type": ["string", "null"]},
+    "agent_role": {"type": "string"},
+    "action_type": {"type": "string"},
+    "latency_ms": {"type": "number"},
+    "status": {"type": "string"},
+    "error": {"type": ["string", "null"]}
+  }
+}

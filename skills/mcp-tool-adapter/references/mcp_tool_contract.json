@@ -1,0 +1,16 @@
+{
+  "tool_name": "string",
+  "description": "string",
+  "input_schema": {
+    "type": "object",
+    "properties": {}
+  },
+  "output_schema": {
+    "type": "object",
+    "properties": {}
+  },
+  "safety": {
+    "allowlist_required": true,
+    "max_timeout_ms": 30000
+  }
+}

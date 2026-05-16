@@ -1,0 +1,10 @@
+root_task: ""
+constraints: []
+subtasks:
+  - id: "T1"
+    owner_role: ""
+    objective: ""
+    expected_output: ""
+merge_policy:
+  conflict_resolution: "highest_evidence_then_highest_confidence"
+  required_sections: [summary, evidence, risks]
