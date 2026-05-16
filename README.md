@@ -1,4 +1,4 @@
-# distributed-agent-skills-interoperability-lab
+# distributed-agent-skills-interoperability
 
 An open-source lab for building distributed, interoperable Agent Skills that help LLM agents coordinate, use tools, trace execution, and evaluate reliability across modern AI systems.
 
