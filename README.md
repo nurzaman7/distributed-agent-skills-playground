@@ -1,4 +1,4 @@
-# Distributed Agent Skills Playground
+# Agent Skills Interoperability Lab
 
 An open-source lab for building distributed, interoperable Agent Skills that help LLM agents coordinate, use tools, trace execution, and evaluate reliability across modern AI systems.
 
