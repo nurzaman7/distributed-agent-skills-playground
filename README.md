@@ -1,4 +1,4 @@
-# distributed-agent-skills-interoperability
+# Distributed Agent Skills Playground
 
 An open-source lab for building distributed, interoperable Agent Skills that help LLM agents coordinate, use tools, trace execution, and evaluate reliability across modern AI systems.
 
@@ -18,7 +18,7 @@ Focus areas:
 ## Repository layout
 
 ```text
-distributed-agent-skills-interoperability-lab/
+distributed-agent-skills-playground/
 ├── README.md
 ├── skills/
 │   ├── distributed-task-router/
